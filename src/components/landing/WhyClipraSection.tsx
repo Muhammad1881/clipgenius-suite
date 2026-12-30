@@ -74,6 +74,10 @@ export function WhyClipraSection() {
                 <img
                   src="https://images.unsplash.com/photo-1573164713988-8665fc963095?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
                   alt="Speaker"
+                  loading="lazy"
+                  decoding="async"
+                  width={600}
+                  height={400}
                   className="w-full h-full object-cover opacity-60"
                 />
                 <div className="absolute w-24 h-32 border-2 border-[#06B6D4] rounded-xl flex items-center justify-center shadow-[0_0_20px_rgba(6,182,212,0.4)]">

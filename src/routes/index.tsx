@@ -3,7 +3,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { ParticleCanvas } from "@/components/landing/ParticleCanvas";
 import { TopAnnouncementBar } from "@/components/landing/TopAnnouncementBar";
 import { LandingHeader } from "@/components/landing/LandingHeader";
-import { HeroSection } from "@/components/landing/HeroSection";
+import { HeroSection, HERO_PREVIEW_IMAGE } from "@/components/landing/HeroSection";
 import { SocialMarquee } from "@/components/landing/SocialMarquee";
 import { HowItWorksSection } from "@/components/landing/HowItWorksSection";
 import { WhyClipraSection } from "@/components/landing/WhyClipraSection";
@@ -61,7 +61,11 @@ export const Route = createFileRoute("/")({
       { name: "twitter:title", content: HERO_TITLE },
       { name: "twitter:description", content: HERO_DESC },
     ],
-    links: [{ rel: "canonical", href: "https://theclipra.com/" }],
+    links: [
+      { rel: "canonical", href: "https://theclipra.com/" },
+      { rel: "preconnect", href: "https://images.unsplash.com" },
+      { rel: "preload", as: "image", href: HERO_PREVIEW_IMAGE, fetchPriority: "high" },
+    ],
     scripts: [
       ldScript(softwareApplicationSchema()),
       {

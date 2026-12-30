@@ -1,7 +1,6 @@
 import { useState } from "react";
 import { Link } from "@tanstack/react-router";
 import { FREE_START_PATH } from "@/lib/public-offer";
-import { motion } from "framer-motion";
 import {
   ArrowRight,
   PlayCircle,
@@ -21,13 +20,15 @@ interface ClipData {
   img: string;
 }
 
+export const HERO_PREVIEW_IMAGE = "https://images.unsplash.com/photo-1534528741775-53994a69daeb?ixlib=rb-4.0.3&auto=format&fit=crop&w=700&q=80";
+
 const clipsData: Record<number, ClipData> = {
   1: {
     title: '"THE EARLY BIRD<br />CATCHES THE WORM" ☀️',
     sub: "Alternative terms for early risers",
     score: "91% VIRAL SCORE",
     scoreVal: 91,
-    img: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?ixlib=rb-4.0.3&auto=format&fit=crop&w=700&q=80",
+    img: HERO_PREVIEW_IMAGE,
   },
   2: {
     title: '"WHOLE LIFE, IT\'S<br />ABOUT CHALLENGE." ⚽',
@@ -70,10 +71,7 @@ export function HeroSection() {
         <div className="flex flex-col items-start z-10 lg:-translate-y-6 xl:-translate-y-10">
           <h1 className="font-display text-5xl sm:text-6xl md:text-7xl lg:text-[4.85rem] xl:text-[5.4rem] font-extrabold leading-[1.03] tracking-tight text-white mb-8 max-w-2xl">
             Turn long videos into <br className="hidden sm:inline" />
-            <motion.span
-              initial={{ opacity: 0, y: 14 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
+            <span
               className="relative inline-block mt-1"
             >
               <span className="relative z-10 text-transparent bg-clip-text bg-gradient-to-r from-[#8B5CF6] via-[#06B6D4] via-[#10B981] to-[#8B5CF6] bg-[length:250%_auto] animate-gradient-shift inline-block drop-shadow-[0_0_35px_rgba(139,92,246,0.4)]">
@@ -83,7 +81,7 @@ export function HeroSection() {
                 className="absolute -inset-x-3 -inset-y-2 bg-gradient-to-r from-[#8B5CF6]/30 via-[#06B6D4]/30 to-[#10B981]/30 blur-2xl opacity-75 animate-pulse-glow -z-0 pointer-events-none"
                 aria-hidden="true"
               />
-            </motion.span>
+            </span>
           </h1>
 
           <div className="flex flex-col sm:flex-row gap-4 w-full sm:w-auto">
@@ -160,6 +158,9 @@ export function HeroSection() {
               <img
                 src={clip.img}
                 alt={clip.sub}
+                width={700}
+                height={1244}
+                fetchPriority={activeClip === 1 ? "high" : "auto"}
                 className={`w-full h-full object-cover transition-opacity duration-300 ${
                   isTransitioning ? "opacity-30" : "opacity-100"
                 }`}
