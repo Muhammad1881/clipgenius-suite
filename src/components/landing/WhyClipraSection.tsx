@@ -25,9 +25,9 @@ export function WhyClipraSection() {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="scroll-stagger grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {/* Feature 1: Viral Scoring on Every Moment (Span 2) */}
-          <GlowCard className="lg:col-span-2 p-8">
+          <GlowCard className="scroll-reveal lg:col-span-2 p-8">
             <div className="flex flex-col justify-between h-full">
               <div className="h-44 bg-black/40 border border-zinc-800 rounded-2xl p-5 mb-6 flex flex-col justify-between relative overflow-hidden">
                 <div className="flex justify-between items-center text-xs font-mono text-zinc-400">
@@ -68,7 +68,7 @@ export function WhyClipraSection() {
           </GlowCard>
 
           {/* Feature 2: 9:16 Auto-reframe */}
-          <GlowCard className="p-8">
+          <GlowCard className="scroll-reveal p-8">
             <div className="flex flex-col justify-between h-full">
               <div className="h-44 bg-black/40 border border-zinc-800 rounded-2xl mb-6 relative overflow-hidden flex items-center justify-center">
                 <img
@@ -100,7 +100,7 @@ export function WhyClipraSection() {
           </GlowCard>
 
           {/* Feature 3: Captions in Multiple Languages */}
-          <GlowCard className="p-8">
+          <GlowCard className="scroll-reveal p-8">
             <div className="flex flex-col justify-between h-full">
               <div className="h-44 bg-black/40 border border-zinc-800 rounded-2xl mb-6 p-4 flex flex-col justify-center items-center text-center">
                 <div className="caption-hormozi text-xl mb-2 text-[#FBBF24]">
@@ -124,7 +124,7 @@ export function WhyClipraSection() {
           </GlowCard>
 
           {/* Feature 4: Hook-first titles & hashtags (Span 2) */}
-          <GlowCard className="lg:col-span-2 p-8">
+          <GlowCard className="scroll-reveal lg:col-span-2 p-8">
             <div className="flex flex-col justify-between h-full">
               <div className="h-44 bg-black/40 border border-zinc-800 rounded-2xl p-5 mb-6 flex flex-col justify-center font-mono text-xs">
                 <div className="flex items-center gap-2 text-zinc-500 mb-2">

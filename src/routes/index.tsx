@@ -12,6 +12,8 @@ import { PricingSection } from "@/components/landing/PricingSection";
 import { FaqSection } from "@/components/landing/FaqSection";
 import { PreFooterCta } from "@/components/landing/PreFooterCta";
 import { LandingFooter } from "@/components/landing/LandingFooter";
+import { ScrollProgress } from "@/components/ScrollProgress";
+import { ScrollReveals } from "@/components/ScrollReveals";
 
 const HERO_TITLE = "Clipra — Turn long videos into viral shorts with AI";
 const HERO_DESC =
@@ -89,7 +91,7 @@ function Landing() {
     <div className="min-h-screen bg-[#07080E] text-white selection:bg-[#8B5CF6]/40 selection:text-white overflow-x-hidden relative">
       {/* Ambient Canvas & Textures */}
       <ParticleCanvas />
-
+      <ScrollProgress />
 
       {/* Top Announcement Bar */}
       <TopAnnouncementBar />
@@ -97,6 +99,7 @@ function Landing() {
       {/* Header & Navigation */}
       <LandingHeader />
 
+      <ScrollReveals>
       <main>
         {/* Hero Section with Interactive Sandbox */}
         <HeroSection />
@@ -122,6 +125,7 @@ function Landing() {
         {/* Pre-Footer CTA */}
         <PreFooterCta />
       </main>
+      </ScrollReveals>
 
       {/* Footer */}
       <LandingFooter />

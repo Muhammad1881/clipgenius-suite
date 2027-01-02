@@ -1,3 +1,8 @@
+# Homepage scroll animations
+- [x] Add once-only staggered workflow, feature, and pricing reveals without delaying the first screen.
+- [x] Add an aurora scroll bar and highlight Creator without continuous border animation.
+- [x] Verify desktop/mobile scrolling, reduced motion, no-JavaScript content, and compilation.
+
 # Loading performance
 - [x] Measure visitor LCP and inspect the first-screen loading path.
 - [x] Remove font stylesheet blocking and headline reveal delays; prioritize the showcase image.

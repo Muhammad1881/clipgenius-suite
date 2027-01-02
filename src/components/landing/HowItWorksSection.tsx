@@ -50,11 +50,11 @@ export function HowItWorksSection() {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div className="scroll-stagger grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
           {steps.map((s) => {
             const Icon = s.icon;
             return (
-              <GlowCard key={s.num} className="p-6 flex flex-col justify-between">
+              <GlowCard key={s.num} className="scroll-reveal p-6 flex flex-col justify-between">
                 <div>
                   <div className="flex items-center justify-between mb-6">
                     <span className="font-mono text-3xl font-extrabold text-white/30">

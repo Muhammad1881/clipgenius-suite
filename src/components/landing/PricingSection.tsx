@@ -22,9 +22,9 @@ export function PricingSection() {
         </div>
 
         {/* 3 Pricing Cards */}
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch">
+        <div className="scroll-stagger grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch">
           {/* 1. FREE PLAN */}
-          <div className="glass-panel rounded-3xl p-8 flex flex-col justify-between border border-white/10 hover:border-zinc-700 transition-colors">
+          <div className="scroll-reveal glass-panel rounded-3xl p-8 flex flex-col justify-between border border-white/10 hover:border-zinc-700 transition-colors">
             <div>
               <div className="flex justify-between items-center mb-2">
                 <h3 className="font-display text-2xl font-bold text-white">Free</h3>
@@ -98,8 +98,8 @@ export function PricingSection() {
           </div>
 
           {/* 2. STARTER PLAN (Best Value) */}
-          <div className="animated-border-wrap shadow-[0_0_50px_rgba(139,92,246,0.18)]">
-            <div className="animated-border-inner p-8 flex flex-col justify-between">
+          <div className="scroll-reveal glass-panel rounded-3xl border border-white/10 hover:border-zinc-700 transition-colors">
+            <div className="p-8 flex flex-col justify-between h-full">
               <div>
                 <div className="flex justify-between items-center mb-2">
                   <h3 className="font-display text-2xl font-bold text-white">Starter</h3>
@@ -184,7 +184,7 @@ export function PricingSection() {
           </div>
 
           {/* 3. CREATOR PLAN (Most Popular) */}
-          <div className="glass-panel rounded-3xl p-8 flex flex-col justify-between border border-white/10 hover:border-zinc-700 transition-colors">
+          <div className="scroll-reveal creator-spotlight glass-panel rounded-3xl p-8 flex flex-col justify-between">
             <div>
               <div className="flex justify-between items-center mb-2">
                 <h3 className="font-display text-2xl font-bold text-white">Creator</h3>
